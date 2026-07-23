@@ -1,0 +1,172 @@
+@font-face {
+  font-family: 'TT Wellingtons Black';
+  src: url('../test-hero-brand/assets/TTWellingtons-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.hero-prominent-1 {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background-color: #F7F9FB;
+  color: #1D2939;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-prominent-1-display {
+  font-family: 'TT Wellingtons Black', sans-serif;
+}
+
+.hero-prominent-1-bg-pattern {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#1D2939 1px, transparent 1px);
+  background-size: 32px 32px;
+  opacity: 0.05;
+  pointer-events: none;
+}
+
+.hero-prominent-1-masthead {
+  font-size: clamp(4rem, 12vw, 16rem);
+  line-height: 0.8;
+  color: rgba(29, 41, 57, 0.03);
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-prominent-1-product-glow {
+  position: absolute;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, rgba(0, 174, 239, 0.15) 0%, rgba(0, 174, 239, 0) 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-prominent-1-product-image {
+  position: relative;
+  z-index: 10;
+  filter: drop-shadow(0 30px 40px rgba(29, 41, 57, 0.15));
+  animation: hero-prominent-1-float 6s ease-in-out infinite;
+}
+
+@keyframes hero-prominent-1-float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+.hero-prominent-1-score-badge {
+  position: absolute;
+  top: 20%;
+  right: -5%;
+  background: white;
+  border-radius: 24px;
+  padding: 1.5rem;
+  box-shadow: 0 20px 40px rgba(29, 41, 57, 0.1);
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid rgba(29, 41, 57, 0.05);
+  transform: rotate(4deg);
+}
+
+.hero-prominent-1-score-ring {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 6px solid #00AEEF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1D2939;
+  margin-bottom: 0.5rem;
+  border-left-color: rgba(0, 174, 239, 0.2);
+  transform: rotate(-45deg);
+}
+
+.hero-prominent-1-score-ring > span {
+  transform: rotate(45deg);
+}
+
+.hero-prominent-1-cta-wrapper {
+  position: relative;
+  z-index: 20;
+}
+
+.hero-prominent-1-button {
+  background-color: #E61E26;
+  color: white;
+  padding: 1.25rem 3rem;
+  border-radius: 9999px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-size: 1.125rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 10px 25px rgba(230, 30, 38, 0.3);
+}
+
+.hero-prominent-1-button:hover {
+  background-color: #c51820;
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(230, 30, 38, 0.4);
+}
+
+.hero-prominent-1-trust-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #1D2939;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background: white;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 12px rgba(29, 41, 57, 0.05);
+}
+
+.hero-prominent-1-trust-badge svg {
+  color: #00AEEF;
+}
+
+.hero-prominent-1-fade-up {
+  animation: hero-prominent-1-fade-up 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+.hero-prominent-1-delay-1 { animation-delay: 0.1s; }
+.hero-prominent-1-delay-2 { animation-delay: 0.2s; }
+.hero-prominent-1-delay-3 { animation-delay: 0.3s; }
+.hero-prominent-1-delay-4 { animation-delay: 0.4s; }
+
+@keyframes hero-prominent-1-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

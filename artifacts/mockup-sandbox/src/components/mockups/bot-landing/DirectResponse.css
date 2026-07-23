@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap');
+
+.bot-dr-page {
+  font-family: 'Inter', sans-serif;
+  --dr-primary: #FF3366; /* Punchy red/pink */
+  --dr-primary-hover: #E62E5C;
+  --dr-dark: #0F172A;
+  --dr-light: #F8FAFC;
+  --dr-cyan: #06B6D4;
+}
+
+.bot-dr-page .font-display {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+}
+
+/* Scroll reveals */
+.bot-dr-page .reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: reveal-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.bot-dr-page .reveal-delay-1 { animation-delay: 0.1s; }
+.bot-dr-page .reveal-delay-2 { animation-delay: 0.2s; }
+.bot-dr-page .reveal-delay-3 { animation-delay: 0.3s; }
+
+@keyframes reveal-up {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Floating animation */
+.bot-dr-page .animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
+
+/* Gradient text */
+.bot-dr-page .text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-image: linear-gradient(90deg, var(--dr-primary), #FF8A00);
+}

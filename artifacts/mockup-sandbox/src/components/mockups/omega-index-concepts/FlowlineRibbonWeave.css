@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.hyb-flow-container-rw {
+  --bg-color: #F0F4F8;
+  --navy: #1D2939;
+  background-color: var(--bg-color);
+  color: var(--navy);
+}
+
+.font-archivo {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.font-figtree {
+  font-family: 'Figtree', sans-serif;
+}
+
+/* Chips Animations */
+.chip-item-rw {
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: slideFadeInRW 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.chip-item-rw:nth-child(2) { animation-delay: 0.05s; }
+.chip-item-rw:nth-child(3) { animation-delay: 0.10s; }
+.chip-item-rw:nth-child(4) { animation-delay: 0.15s; }
+.chip-item-rw:nth-child(5) { animation-delay: 0.20s; }
+.chip-item-rw:nth-child(6) { animation-delay: 0.25s; }
+.chip-item-rw:nth-child(7) { animation-delay: 0.30s; }
+
+@keyframes slideFadeInRW {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.chip-card-rw {
+  transition: all 0.3s ease;
+  border-width: 2px;
+}
+.chip-card-rw:hover {
+  transform: translateX(4px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+}
+
+/* Ribbon Flow Lines */
+.ribbon-path-rw {
+  fill: none;
+  stroke-dasharray: 12 12;
+  animation: flowRibbonsRW 1s linear infinite;
+  stroke-linecap: round;
+  mix-blend-mode: multiply;
+  transition: d 0.3s ease;
+}
+
+@keyframes flowRibbonsRW {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+/* Spectrum Marker */
+.spectrum-marker-container-rw {
+  left: 0%;
+  animation: slideMarkerRW 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation-delay: 0.15s;
+}
+
+@keyframes slideMarkerRW {
+  0% { left: 0%; }
+  100% { left: 84%; }
+}
+
+.pulse-marker-rw {
+  animation: pulseGlowRW 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulseGlowRW {
+  0% { box-shadow: 0 0 0 0 rgba(0, 174, 239, 0.4); }
+  70% { box-shadow: 0 0 0 10px rgba(0, 174, 239, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 174, 239, 0); }
+}
+
+.fade-in-delayed-rw {
+  opacity: 0;
+  animation: simpleFadeRW 0.8s ease forwards;
+  animation-delay: 0.3s;
+}
+
+@keyframes simpleFadeRW {
+  to { opacity: 1; }
+}

@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.trend-spectrum-board {
+  --bot-red: #E61E26;
+  --bot-navy: #1D2939;
+  --bot-slate: #475467;
+  --bot-cyan: #00AEEF;
+  --bot-gold: #FDBA16;
+  --bot-white: #FFFFFF;
+  --bot-black: #222222;
+
+  font-family: 'Figtree', sans-serif;
+  background-color: #F8FAFC;
+  color: var(--bot-navy);
+  -webkit-font-smoothing: antialiased;
+}
+
+.trend-spectrum-board .font-display {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.trend-spectrum-board .bg-bot-navy { background-color: var(--bot-navy); }
+.trend-spectrum-board .bg-bot-red { background-color: var(--bot-red); }
+.trend-spectrum-board .bg-bot-cyan { background-color: var(--bot-cyan); }
+.trend-spectrum-board .bg-bot-gold { background-color: var(--bot-gold); }
+
+.trend-spectrum-board .text-bot-navy { color: var(--bot-navy); }
+.trend-spectrum-board .text-bot-red { color: var(--bot-red); }
+.trend-spectrum-board .text-bot-cyan { color: var(--bot-cyan); }
+.trend-spectrum-board .text-bot-gold { color: var(--bot-gold); }
+.trend-spectrum-board .text-bot-slate { color: var(--bot-slate); }

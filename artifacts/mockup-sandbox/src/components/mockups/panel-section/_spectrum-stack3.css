@@ -1,0 +1,30 @@
+@keyframes ss3-slide-down-rail {
+  from { height: 0; opacity: 0; }
+  to { height: 100%; opacity: 1; }
+}
+
+@keyframes ss3-slide-in-chip {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes ss3-pop-badge {
+  0% { opacity: 0; transform: scale(0.9); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.animate-ss3-slide-down-rail {
+  animation: ss3-slide-down-rail 1.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-ss3-slide-in-chip {
+  animation: ss3-slide-in-chip 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-ss3-pop-badge {
+  animation: ss3-pop-badge 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.rail-gradient {
+  background: linear-gradient(to bottom, #00AEEF 0%, #00AEEF 45%, #FDBA16 55%, #FDBA16 95%, #E61E26 100%);
+}

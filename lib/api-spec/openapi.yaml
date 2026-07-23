@@ -1,0 +1,246 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: admin
+    description: Admin authentication
+  - name: reportCopy
+    description: Editable report copy
+  - name: labResults
+    description: Lab test results intake and retrieval
+paths:
+  /admin/login:
+    post:
+      operationId: adminLogin
+      tags: [admin]
+      summary: Log in as admin
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/AdminCredentials"
+      responses:
+        "200":
+          description: Logged in
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AdminSession"
+        "401":
+          description: Invalid credentials
+  /admin/logout:
+    post:
+      operationId: adminLogout
+      tags: [admin]
+      summary: Log out
+      responses:
+        "200":
+          description: Logged out
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AdminSession"
+  /admin/me:
+    get:
+      operationId: adminMe
+      tags: [admin]
+      summary: Current admin session
+      responses:
+        "200":
+          description: Session status
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/AdminSession"
+  /report-copy:
+    get:
+      operationId: listReportCopy
+      tags: [reportCopy]
+      summary: List all report copy overrides
+      responses:
+        "200":
+          description: All copy entries
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/CopyEntry"
+  /report-copy/{key}:
+    put:
+      operationId: updateReportCopy
+      tags: [reportCopy]
+      summary: Create or update a copy entry
+      parameters:
+        - name: key
+          in: path
+          required: true
+          schema:
+            type: string
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CopyEntryUpdate"
+      responses:
+        "200":
+          description: Saved entry
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/CopyEntry"
+  /lab-results:
+    get:
+      operationId: listLabResults
+      tags: [labResults]
+      summary: List lab results for a patient (oldest first)
+      parameters:
+        - name: patientId
+          in: query
+          required: true
+          schema:
+            type: string
+      responses:
+        "200":
+          description: All results for the patient, oldest first
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/LabResult"
+    post:
+      operationId: createLabResult
+      tags: [labResults]
+      summary: Ingest a new lab result
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/LabResultInput"
+      responses:
+        "201":
+          description: Stored result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/LabResult"
+        "401":
+          description: Missing or invalid API key / session
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+components:
+  schemas:
+    AdminCredentials:
+      type: object
+      properties:
+        email:
+          type: string
+        password:
+          type: string
+      required:
+        - email
+        - password
+    AdminSession:
+      type: object
+      properties:
+        loggedIn:
+          type: boolean
+      required:
+        - loggedIn
+    CopyEntry:
+      type: object
+      properties:
+        key:
+          type: string
+        value:
+          type: string
+      required:
+        - key
+        - value
+    CopyEntryUpdate:
+      type: object
+      properties:
+        value:
+          type: string
+      required:
+        - value
+    LabResultInput:
+      type: object
+      description: Raw marker values from the lab, one record per blood draw
+      properties:
+        patientId:
+          type: string
+          description: Stable patient identifier from the lab or LIMS
+        patientName:
+          type: string
+        collectedAt:
+          type: string
+          description: Sample collection date, ISO format YYYY-MM-DD
+        dha:
+          type: number
+          description: DHA, percent of total RBC fatty acids
+        epa:
+          type: number
+          description: EPA, percent of total RBC fatty acids
+        o3Index:
+          type: number
+          description: Omega-3 Index, percent
+        aaEpa:
+          type: number
+          description: AA to EPA ratio
+        o6O3:
+          type: number
+          description: Omega-6 to Omega-3 ratio
+        oleic:
+          type: number
+          description: Oleic acid, percent of total RBC fatty acids
+      required:
+        - patientId
+        - patientName
+        - collectedAt
+        - dha
+        - epa
+        - o3Index
+        - aaEpa
+        - o6O3
+        - oleic
+    LabResult:
+      allOf:
+        - $ref: "#/components/schemas/LabResultInput"
+        - type: object
+          properties:
+            id:
+              type: integer
+          required:
+            - id
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+

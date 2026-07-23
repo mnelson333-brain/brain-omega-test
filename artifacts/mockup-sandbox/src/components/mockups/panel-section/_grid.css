@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700;800;900&display=swap');
+
+.analyte-grid-container {
+  font-family: 'Figtree', sans-serif;
+  --brand-red: #E61E26;
+  --brand-navy: #1D2939;
+  --brand-cyan: #00AEEF;
+  --brand-gold: #FDBA16;
+  --brand-bg: #F8FAFC;
+  --brand-border: #E2E8F0;
+  --brand-text: #475569;
+}
+
+.analyte-card {
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.analyte-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -10px rgba(29, 41, 57, 0.1);
+}

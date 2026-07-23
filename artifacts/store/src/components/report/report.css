@@ -1,0 +1,69 @@
+.report-spectrum-dashboard {
+  --dash-bg: #F0F4F8;
+  --dash-surface: #FFFFFF;
+  --dash-border: #E2E8F0;
+  --dash-text: #1D2939;
+  --dash-muted: #64748B;
+
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--dash-bg);
+  color: var(--dash-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.report-spectrum-dashboard .font-display {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.report-spectrum-dashboard .scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.report-spectrum-dashboard .scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media print {
+  .report-spectrum-dashboard {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background-color: white;
+  }
+  .report-spectrum-dashboard button {
+    display: none !important;
+  }
+  .report-spectrum-dashboard .shadow-sm,
+  .report-spectrum-dashboard .shadow-md {
+    box-shadow: none !important;
+  }
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+  .report-spectrum-dashboard .rounded-xl {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .report-spectrum-dashboard .grid {
+    display: block !important;
+  }
+  .report-spectrum-dashboard .grid > * {
+    margin-bottom: 1rem;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .report-spectrum-dashboard h2,
+  .report-spectrum-dashboard h3 {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .report-spectrum-dashboard main {
+    max-width: 100% !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+  .report-spectrum-dashboard .overflow-x-auto {
+    flex-wrap: wrap !important;
+    overflow: visible !important;
+  }
+}

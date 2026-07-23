@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.hyb-assembly {
+  --brand-navy: #1D2939;
+  --brand-red: #E61E26;
+  --brand-gold: #FDBA16;
+  --brand-cyan: #00AEEF;
+  --brand-light: #F0F4F8;
+  
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--brand-light);
+  color: var(--brand-navy);
+}
+
+.hyb-assembly-display {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+/* Animations */
+@keyframes hybFadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes hybExpandWidth {
+  from { width: 0; opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes hybMarkerDrop {
+  from { opacity: 0; transform: translate(-50%, -20px) scale(0.8); }
+  to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+}
+
+@keyframes hybFlowDash {
+  to { stroke-dashoffset: -20; }
+}
+
+.animate-fade-in-up {
+  opacity: 0;
+  animation: hybFadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-spectrum-tier {
+  opacity: 0;
+  animation: hybExpandWidth 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-marker {
+  opacity: 0;
+  animation: hybMarkerDrop 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
+.delay-600 { animation-delay: 600ms; }
+.delay-700 { animation-delay: 700ms; }
+.delay-800 { animation-delay: 800ms; }
+.delay-900 { animation-delay: 900ms; }
+.delay-1000 { animation-delay: 1000ms; }
+.delay-1200 { animation-delay: 1200ms; }
+.delay-1500 { animation-delay: 1500ms; }
+
+.flow-line {
+  stroke-dasharray: 4 4;
+  animation: hybFlowDash 1s linear infinite;
+}

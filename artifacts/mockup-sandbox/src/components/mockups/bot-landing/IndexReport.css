@@ -1,0 +1,78 @@
+.ir-root {
+  --bot-bg: #F0F4F8;
+  --bot-card: #FFFFFF;
+  --bot-navy: #1D2939;
+  --bot-red: #E61E26;
+  --bot-amber: #FDBA16;
+  --bot-cyan: #00AEEF;
+  --bot-text: #475467;
+  --bot-border: #E2E8F0;
+  
+  background-color: var(--bot-bg);
+  color: var(--bot-navy);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+.ir-root .font-display {
+  font-family: "TT Wellingtons", system-ui, sans-serif;
+}
+
+/* Animations */
+@keyframes ir-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ir-animate-fade-up {
+  animation: ir-fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+.ir-delay-1 { animation-delay: 0.1s; }
+.ir-delay-2 { animation-delay: 0.2s; }
+.ir-delay-3 { animation-delay: 0.3s; }
+.ir-delay-4 { animation-delay: 0.4s; }
+
+.ir-spectrum-bar {
+  background: linear-gradient(90deg, var(--bot-red) 0%, var(--bot-amber) 50%, var(--bot-cyan) 100%);
+}
+
+.ir-glass-card {
+  background: rgba(255, 255, 255, 1);
+  border: 1px solid var(--bot-border);
+  box-shadow: 0 25px 50px -12px rgba(29, 41, 57, 0.15), 0 0 0 1px rgba(29, 41, 57, 0.05);
+}
+
+.ir-perspective {
+  perspective: 1500px;
+}
+
+.ir-3d-card {
+  transform: rotateY(-12deg) rotateX(8deg) rotateZ(-2deg) translateZ(0);
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ir-3d-card:hover {
+  transform: rotateY(-5deg) rotateX(4deg) rotateZ(0deg) translateZ(20px);
+}
+
+.ir-floating-badge {
+  transform: translateZ(50px);
+  box-shadow: 0 15px 30px -5px rgba(0, 0, 0, 0.1);
+}
+
+.ir-gauge-circle {
+  transition: stroke-dashoffset 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ir-progress-fill {
+  transition: width 1s cubic-bezier(0.16, 1, 0.3, 1);
+}

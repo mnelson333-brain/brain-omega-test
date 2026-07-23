@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.hero-left-3-wrapper {
+  --bot-red: #E61E26;
+  --bot-navy: #1D2939;
+  --bot-cyan: #00AEEF;
+  --bot-gold: #FDBA16;
+  --bot-amber: #FDBA16;
+  --bot-bg: #F7F9FB;
+  --bot-border: #E4E9F0;
+  --bot-text: #4A5568;
+
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--bot-bg);
+  color: var(--bot-navy);
+  min-height: 100vh;
+}
+
+.hero-left-3-wrapper h1,
+.hero-left-3-wrapper h2,
+.hero-left-3-wrapper h3,
+.hero-left-3-wrapper .font-display {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+/* Animations */
+@keyframes hl3-fade-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hl3-animate-fade-up {
+  animation: hl3-fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+.hl3-delay-1 { animation-delay: 0.1s; }
+.hl3-delay-2 { animation-delay: 0.2s; }
+.hl3-delay-3 { animation-delay: 0.3s; }
+.hl3-delay-4 { animation-delay: 0.4s; }
+
+/* Visuals */
+.hl3-spectrum-bar {
+  background: linear-gradient(90deg, var(--bot-red) 0%, var(--bot-amber) 50%, var(--bot-cyan) 100%);
+}
+
+.hl3-glass-card {
+  background: #FFFFFF;
+  border: 1px solid var(--bot-border);
+  box-shadow: 0 25px 50px -12px rgba(29, 41, 57, 0.15), 0 0 0 1px rgba(29, 41, 57, 0.05);
+}
+
+.hl3-perspective { perspective: 1500px; }
+
+.hl3-3d-card {
+  transform: rotateY(-12deg) rotateX(8deg) rotateZ(-2deg) translateZ(0);
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hl3-3d-card:hover {
+  transform: rotateY(-5deg) rotateX(4deg) rotateZ(0deg) translateZ(20px);
+}
+
+/* Base styles for report chart */
+.hl3-progress-fill {
+  transition: width 1s cubic-bezier(0.16, 1, 0.3, 1);
+}

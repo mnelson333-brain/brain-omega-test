@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.trend-graph-area {
+  --bot-red: #E61E26;
+  --bot-navy: #1D2939;
+  --bot-slate: #475467;
+  --bot-cyan: #00AEEF;
+  --bot-gold: #FDBA16;
+  --bot-page: #F8FAFC;
+  --bot-surface: #FFFFFF;
+  --bot-border: #E2E8F0;
+  
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--bot-page);
+  color: var(--bot-navy);
+  -webkit-font-smoothing: antialiased;
+}
+
+.trend-graph-area .font-display {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+@keyframes drawLine {
+  from { stroke-dashoffset: 1000; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes fadeArea {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.trend-graph-area .animate-line {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: drawLine 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.trend-graph-area .animate-area {
+  opacity: 0;
+  animation: fadeArea 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards 0.2s;
+}
+
+.trend-graph-area .animate-point {
+  opacity: 0;
+  transform: scale(0.8);
+  animation: fadeArea 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}

@@ -1,0 +1,20 @@
+@keyframes ss1-slide-in-bar {
+  0% { width: 0; }
+  100% { width: var(--target-width); }
+}
+
+@keyframes ss1-pop-in-marker {
+  0% { transform: translate(-50%, -50%) scale(0); opacity: 0; }
+  70% { transform: translate(-50%, -50%) scale(1.2); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(1); opacity: 1; }
+}
+
+.ss1-animate-bar {
+  animation: ss1-slide-in-bar 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  width: var(--target-width);
+}
+
+.ss1-animate-marker {
+  animation: ss1-pop-in-marker 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  opacity: 0;
+}

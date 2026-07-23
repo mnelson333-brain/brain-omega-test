@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+.report-editorial {
+  --editorial-bg: #FDFBF7;
+  --editorial-text: #1C1A18;
+  --editorial-accent: #8E3B20;
+  --editorial-secondary: #2C3D30;
+  --editorial-muted: #8A857D;
+  --editorial-paper: #F3F0E9;
+  
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--editorial-bg);
+  color: var(--editorial-text);
+}
+
+.report-editorial h1,
+.report-editorial h2,
+.report-editorial h3,
+.report-editorial h4,
+.report-editorial h5,
+.report-editorial h6,
+.report-editorial .font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.report-editorial .drop-cap::first-letter {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  float: left;
+  line-height: 0.8;
+  padding-right: 0.5rem;
+  padding-top: 0.5rem;
+  color: var(--editorial-accent);
+}
+
+.report-editorial .editorial-rule {
+  border-bottom: 2px solid var(--editorial-text);
+}
+.report-editorial .editorial-rule-thin {
+  border-bottom: 1px solid var(--editorial-muted);
+}

@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;500;600;700&family=Figtree:wght@400;500;600;700&display=swap');
+
+.hl2-wrapper {
+  --hl2-red: #E61E26;
+  --hl2-navy: #1D2939;
+  --hl2-cyan: #00AEEF;
+  --hl2-gold: #FDBA16;
+  --hl2-bg: #F7F9FB;
+  --hl2-border: #E4E9F0;
+  --hl2-text: #4A5568;
+
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--hl2-bg);
+  min-height: 100vh;
+  color: var(--hl2-navy);
+}
+
+.hl2-display {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.hl2-spectrum-rule {
+  height: 3px;
+  background: linear-gradient(90deg, var(--hl2-red) 0%, var(--hl2-gold) 33%, var(--hl2-cyan) 66%, var(--hl2-navy) 100%);
+  width: 100%;
+}
+
+.hl2-glass-card {
+  background: #FFFFFF;
+  border: 1px solid var(--hl2-border);
+  box-shadow: 0 25px 50px -12px rgba(29, 41, 57, 0.15), 0 0 0 1px rgba(29, 41, 57, 0.05);
+}
+
+.hl2-perspective { perspective: 1500px; }
+
+.hl2-3d-card {
+  transform: rotateY(-12deg) rotateX(8deg) rotateZ(-2deg) translateZ(0);
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hl2-3d-card:hover {
+  transform: rotateY(-5deg) rotateX(4deg) rotateZ(0deg) translateZ(20px);
+}
+
+.hl2-spectrum-bar {
+  background: linear-gradient(90deg, var(--hl2-red) 0%, var(--hl2-gold) 50%, var(--hl2-cyan) 100%);
+}

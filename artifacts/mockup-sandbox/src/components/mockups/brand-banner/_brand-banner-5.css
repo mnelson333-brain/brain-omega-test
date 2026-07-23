@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+@font-face {
+  font-family: 'TT Wellingtons';
+  src: url('../test-hero-brand/assets/TTWellingtons-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.bot-bb5-container {
+  --bot-red: #E61E26;
+  --bot-navy: #1D2939;
+  --bot-cyan: #00AEEF;
+  --bot-gold: #FDBA16;
+  --bot-bg: #F7F9FB;
+  --bot-border: #E4E9F0;
+  --bot-text: #4A5568;
+  
+  --font-brand: 'TT Wellingtons', sans-serif;
+  --font-display: 'Archivo Narrow', sans-serif;
+  --font-body: 'Figtree', sans-serif;
+
+  background-color: var(--bot-bg);
+  min-height: 100vh;
+  font-family: var(--font-body);
+  color: var(--bot-text);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Nav */
+.bot-bb5-nav {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--bot-border);
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 32px;
+  position: relative;
+  z-index: 10;
+}
+
+.bot-bb5-nav-inner {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bot-bb5-nav-logo {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+}
+
+.bot-bb5-nav-links {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .bot-bb5-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+  }
+}
+
+.bot-bb5-nav-link {
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--bot-navy);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.bot-bb5-nav-link:hover {
+  color: var(--bot-cyan);
+}
+
+.bot-bb5-nav-btn {
+  background-color: transparent;
+  border: 1px solid var(--bot-navy);
+  color: var(--bot-navy);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 10px 24px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.bot-bb5-nav-btn:hover {
+  background-color: var(--bot-navy);
+  color: #FFFFFF;
+}
+
+/* Hero */
+.bot-bb5-hero {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 80px 24px;
+  background: linear-gradient(135deg, rgba(253,186,22,0.03) 0%, rgba(0,174,239,0.03) 100%);
+}
+
+.bot-bb5-hero-inner {
+  position: relative;
+  max-width: 1000px;
+  width: 100%;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.bot-bb5-brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.bot-bb5-brandmark {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  flex-shrink: 0;
+  filter: drop-shadow(0 10px 15px rgba(29, 41, 57, 0.05));
+}
+
+@media (min-width: 768px) {
+  .bot-bb5-brandmark {
+    width: 96px;
+    height: 96px;
+  }
+}
+
+.bot-bb5-brand-text {
+  font-family: var(--font-brand);
+  font-size: 48px;
+  line-height: 0.9;
+  color: var(--bot-navy);
+  text-transform: uppercase;
+  margin: 0;
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .bot-bb5-brand-text {
+    font-size: 72px;
+  }
+}
+
+.bot-bb5-trademark {
+  font-size: 0.4em;
+  vertical-align: super;
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--bot-text);
+  margin-left: 4px;
+}
+
+.bot-bb5-headline {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--bot-navy);
+  margin: 0 0 16px 0;
+  max-width: 600px;
+  line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+  .bot-bb5-headline {
+    font-size: 36px;
+    margin-left: 120px; /* Align with text, bypassing logo */
+  }
+}
+
+.bot-bb5-subhead {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--bot-text);
+  margin: 0 0 48px 0;
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+  .bot-bb5-subhead {
+    font-size: 20px;
+    margin-left: 120px;
+  }
+}
+
+.bot-bb5-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+@media (min-width: 768px) {
+  .bot-bb5-actions {
+    flex-direction: row;
+    align-items: center;
+    margin-left: 120px;
+  }
+}
+
+.bot-bb5-cta {
+  background-color: var(--bot-red);
+  color: #FFFFFF;
+  border: none;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  padding: 16px 36px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 14px rgba(230, 30, 38, 0.2);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bot-bb5-cta:hover {
+  background-color: #C8151D;
+  box-shadow: 0 6px 20px rgba(230, 30, 38, 0.3);
+  transform: translateY(-1px);
+}
+
+.bot-bb5-score-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--bot-border);
+  padding: 8px 16px 8px 8px;
+  border-radius: 40px;
+  box-shadow: 0 4px 12px rgba(29, 41, 57, 0.04);
+}
+
+.bot-bb5-score-circle {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--bot-cyan);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.bot-bb5-score-label {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--bot-navy);
+}
+
+.bot-bb5-trust-cues {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 32px;
+  border-top: 1px solid var(--bot-border);
+  padding-top: 32px;
+}
+
+@media (min-width: 768px) {
+  .bot-bb5-trust-cues {
+    margin-left: 120px;
+  }
+}
+
+.bot-bb5-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--bot-navy);
+}
+
+.bot-bb5-trust-icon {
+  color: var(--bot-gold);
+  width: 20px;
+  height: 20px;
+}
+
+.bot-bb5-hero-bg-accent {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 50%;
+  background: radial-gradient(circle at 70% 50%, rgba(253,186,22,0.04) 0%, rgba(0,174,239,0.02) 50%, transparent 80%);
+  pointer-events: none;
+  z-index: 0;
+}

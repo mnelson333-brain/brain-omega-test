@@ -1,0 +1,388 @@
+@font-face {
+  font-family: 'TTWellingtons';
+  src: url('../test-hero-brand/assets/TTWellingtons-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+.hp5-wrapper {
+  background-color: #F7F9FB;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow: hidden;
+  position: relative;
+  padding: 4rem 2rem;
+}
+
+.hp5-bg-accent {
+  position: absolute;
+  top: -20%;
+  right: -10%;
+  width: 800px;
+  height: 800px;
+  background: radial-gradient(circle, rgba(0, 174, 239, 0.08) 0%, rgba(247, 249, 251, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hp5-bg-accent-2 {
+  position: absolute;
+  bottom: -10%;
+  left: -10%;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(230, 30, 38, 0.05) 0%, rgba(247, 249, 251, 0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hp5-container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.hp5-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  animation: hp5-fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hp5-urgency {
+  color: #E61E26;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.hp5-urgency::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 3px;
+  background-color: #E61E26;
+}
+
+.hp5-title {
+  font-family: 'TTWellingtons', sans-serif;
+  font-size: 4.5rem;
+  line-height: 1.05;
+  color: #1D2939;
+  margin: 0 0 1.5rem 0;
+  letter-spacing: -0.02em;
+}
+
+.hp5-title span {
+  color: #00AEEF;
+  position: relative;
+  display: inline-block;
+}
+
+.hp5-title span::after {
+  content: '';
+  position: absolute;
+  bottom: 0.1em;
+  left: 0;
+  width: 100%;
+  height: 0.15em;
+  background-color: #00AEEF;
+  opacity: 0.2;
+  z-index: -1;
+}
+
+.hp5-subtitle {
+  font-size: 1.5rem;
+  color: #1D2939;
+  font-weight: 600;
+  line-height: 1.4;
+  margin: 0 0 2.5rem 0;
+  max-width: 480px;
+}
+
+.hp5-subtitle span {
+  color: #E61E26;
+}
+
+.hp5-cta-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.hp5-btn {
+  background-color: #00AEEF;
+  color: #ffffff;
+  border: none;
+  border-radius: 9999px;
+  padding: 1.25rem 2.5rem;
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 174, 239, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  text-transform: uppercase;
+}
+
+.hp5-btn:hover {
+  transform: translateY(-2px);
+  background-color: #009EDB;
+  box-shadow: 0 15px 35px rgba(0, 174, 239, 0.4);
+}
+
+.hp5-trust-cues {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  color: #1D2939;
+  font-size: 0.875rem;
+  font-weight: 700;
+  opacity: 0.8;
+}
+
+.hp5-trust-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hp5-trust-icon {
+  color: #00AEEF;
+}
+
+.hp5-visual {
+  position: relative;
+  height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: hp5-fade-in-left 1s cubic-bezier(0.16, 1, 0.3, 1) 0.2s forwards;
+  opacity: 0;
+}
+
+.hp5-product-backdrop {
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 25px 50px -12px rgba(29, 41, 57, 0.1);
+  z-index: 1;
+}
+
+.hp5-product-img {
+  position: relative;
+  z-index: 2;
+  max-width: 110%;
+  height: auto;
+  transform: scale(1.1) translateX(20px);
+  filter: drop-shadow(0 30px 40px rgba(29, 41, 57, 0.15));
+  animation: hp5-float 6s ease-in-out infinite;
+}
+
+.hp5-score-badge {
+  position: absolute;
+  bottom: 10%;
+  left: -5%;
+  background-color: #ffffff;
+  border-radius: 24px;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 20px 40px rgba(29, 41, 57, 0.12);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  border: 1px solid rgba(29, 41, 57, 0.05);
+  animation: hp5-fade-in-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+  opacity: 0;
+}
+
+.hp5-score-ring {
+  width: 80px;
+  height: 80px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hp5-score-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.hp5-score-num {
+  font-family: 'TTWellingtons', sans-serif;
+  font-size: 2.5rem;
+  color: #1D2939;
+  position: relative;
+  z-index: 2;
+}
+
+.hp5-score-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.hp5-score-label {
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  color: #1D2939;
+}
+
+.hp5-score-desc {
+  font-size: 0.875rem;
+  color: #00AEEF;
+  font-weight: 700;
+}
+
+.hp5-brand-mark {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  z-index: 20;
+}
+
+.hp5-brand-icon {
+  width: 32px;
+  height: 32px;
+}
+
+.hp5-brand-name {
+  font-family: 'TTWellingtons', sans-serif;
+  font-size: 1.25rem;
+  color: #E61E26;
+  letter-spacing: -0.02em;
+}
+
+.hp5-brand-name span {
+  color: #1D2939;
+}
+
+@keyframes hp5-fade-in-up {
+  0% {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hp5-fade-in-left {
+  0% {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes hp5-float {
+  0% {
+    transform: scale(1.1) translateX(20px) translateY(0);
+  }
+  50% {
+    transform: scale(1.1) translateX(20px) translateY(-15px);
+  }
+  100% {
+    transform: scale(1.1) translateX(20px) translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .hp5-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 3rem;
+  }
+  
+  .hp5-content {
+    align-items: center;
+  }
+  
+  .hp5-title {
+    font-size: 3.5rem;
+  }
+  
+  .hp5-cta-group {
+    align-items: center;
+  }
+  
+  .hp5-visual {
+    height: 400px;
+  }
+  
+  .hp5-product-backdrop {
+    width: 320px;
+    height: 320px;
+  }
+  
+  .hp5-product-img {
+    transform: scale(1) translateX(0);
+  }
+  
+  .hp5-score-badge {
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -20px;
+  }
+  
+  @keyframes hp5-float {
+    0% { transform: scale(1) translateX(0) translateY(0); }
+    50% { transform: scale(1) translateX(0) translateY(-10px); }
+    100% { transform: scale(1) translateX(0) translateY(0); }
+  }
+}
+
+@media (max-width: 640px) {
+  .hp5-title {
+    font-size: 2.75rem;
+  }
+  
+  .hp5-subtitle {
+    font-size: 1.25rem;
+  }
+  
+  .hp5-trust-cues {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

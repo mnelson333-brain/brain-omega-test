@@ -1,0 +1,37 @@
+.flow5-gradient-cyan {
+  background: linear-gradient(to right, #E61E26 0%, #E2E8F0 50%, #00AEEF 100%);
+}
+
+.flow5-gradient-gold {
+  background: linear-gradient(to right, #E61E26 0%, #E2E8F0 50%, #FDBA16 100%);
+}
+
+.flow5-gradient-hero {
+  background: linear-gradient(to right, #E61E26 0%, #E2E8F0 30%, #00AEEF 100%);
+}
+
+.flow5-stream {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: flow5-draw 2s forwards ease-out, flow5-pulse 4s infinite alternate ease-in-out 2s;
+}
+
+@keyframes flow5-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes flow5-pulse {
+  0% { opacity: 0.3; }
+  100% { opacity: 0.8; }
+}
+
+.flow5-orbit-ring {
+  animation: flow5-rotate 20s linear infinite;
+}
+
+@keyframes flow5-rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

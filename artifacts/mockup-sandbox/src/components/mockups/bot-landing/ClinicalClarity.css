@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+.cc-root {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #F0F4F8;
+  color: #1D2939;
+  overflow-x: hidden;
+}
+
+.cc-navy {
+  color: #1D2939;
+}
+
+.cc-bg-navy {
+  background-color: #1D2939;
+}
+
+.cc-red {
+  color: #E61E26;
+}
+
+.cc-bg-red {
+  background-color: #E61E26;
+}
+
+.cc-amber {
+  color: #FDBA16;
+}
+
+.cc-bg-amber {
+  background-color: #FDBA16;
+}
+
+.cc-cyan {
+  color: #00AEEF;
+}
+
+.cc-bg-cyan {
+  background-color: #00AEEF;
+}
+
+.cc-card {
+  background-color: #FFFFFF;
+  border-radius: 1rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+  border: 1px solid rgba(29, 41, 57, 0.05);
+}
+
+.cc-fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.cc-fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.cc-delay-1 {
+  transition-delay: 0.1s;
+}
+
+.cc-delay-2 {
+  transition-delay: 0.2s;
+}
+
+.cc-delay-3 {
+  transition-delay: 0.3s;
+}
+
+/* Custom Scrollbar for a more clinical feel */
+.cc-root::-webkit-scrollbar {
+  width: 8px;
+}
+.cc-root::-webkit-scrollbar-track {
+  background: #F0F4F8;
+}
+.cc-root::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 4px;
+}
+.cc-root::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

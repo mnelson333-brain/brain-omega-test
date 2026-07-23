@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.brainmap-container {
+  --bg: #F0F4F8;
+  --navy: #1D2939;
+  --red: #E61E26;
+  --gold: #FDBA16;
+  --cyan: #00AEEF;
+  background-color: var(--bg);
+  color: var(--navy);
+}
+
+.font-archivo {
+  font-family: "Archivo Narrow", sans-serif;
+}
+
+.font-figtree {
+  font-family: "Figtree", sans-serif;
+}
+
+.biomarker-line {
+  stroke: var(--navy);
+  stroke-width: 1.5;
+  opacity: 0.3;
+  stroke-dasharray: 4 4;
+}
+
+.brain-glow {
+  filter: drop-shadow(0 0 20px rgba(0, 174, 239, 0.3));
+}
+
+.radial-dial-container {
+  --bg: #1D2939; /* Navy */
+  --text: #F0F4F8;
+  --red: #E61E26;
+  --gold: #FDBA16;
+  --cyan: #00AEEF;
+  
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Figtree", sans-serif;
+}
+
+.radial-dial-container h1,
+.radial-dial-container h2,
+.radial-dial-container h3,
+.radial-dial-container h4,
+.radial-dial-container .font-display {
+  font-family: "Archivo Narrow", sans-serif;
+}
+
+/* Animations for dial */
+.dial-arc {
+  stroke-dasharray: 503;
+  stroke-dashoffset: 503;
+  animation: drawArc 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+.dial-arc-delay-1 { animation-delay: 0.2s; }
+.dial-arc-delay-2 { animation-delay: 0.4s; }
+.dial-arc-delay-3 { animation-delay: 0.6s; }
+
+@keyframes drawArc {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.needle-group {
+  transform-origin: 200px 200px;
+  transform: rotate(-90deg);
+  animation: swingNeedle 1.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  animation-delay: 1s;
+}
+
+@keyframes swingNeedle {
+  /* It needs to be generated inline depending on score, but we can animate from -90 to the score angle inline */
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.chip-stagger-1 { animation-delay: 1.2s; }
+.chip-stagger-2 { animation-delay: 1.3s; }
+.chip-stagger-3 { animation-delay: 1.4s; }
+.chip-stagger-4 { animation-delay: 1.5s; }
+.chip-stagger-5 { animation-delay: 1.6s; }
+.chip-stagger-6 { animation-delay: 1.7s; }
+
+.radial-chip {
+  background: rgba(240, 244, 248, 0.05);
+  border: 1px solid rgba(240, 244, 248, 0.1);
+  transition: all 0.3s ease;
+}
+
+.radial-chip:hover {
+  background: rgba(240, 244, 248, 0.1);
+  border-color: rgba(0, 174, 239, 0.4);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 174, 239, 0.1);
+}

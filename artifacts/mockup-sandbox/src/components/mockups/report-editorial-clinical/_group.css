@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&display=swap');
+
+.report-editorial-clinical {
+  --bot-red: #E61E26;
+  --bot-navy: #1D2939;
+  --bot-slate: #475467;
+  --bot-white: #FFFFFF;
+  --bot-black: #222222;
+  --bot-cyan: #00AEEF;
+  --bot-gold: #FDBA16;
+  
+  --bot-bg: var(--bot-white);
+  --bot-text: var(--bot-navy);
+  --bot-muted: var(--bot-slate);
+  --bot-accent: var(--bot-red);
+  --bot-paper: #F9FAFB; /* very light gray for contrast */
+
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--bot-bg);
+  color: var(--bot-text);
+}
+
+.report-editorial-clinical .font-condensed {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.report-editorial-clinical .drop-cap::first-letter {
+  font-family: 'Archivo Narrow', sans-serif;
+  font-size: 4rem;
+  float: left;
+  line-height: 0.8;
+  padding-right: 0.5rem;
+  padding-top: 0.5rem;
+  color: var(--bot-accent);
+  font-weight: 700;
+}
+
+.report-editorial-clinical .clinical-rule {
+  border-bottom: 2px solid var(--bot-navy);
+}
+
+.report-editorial-clinical .clinical-rule-thin {
+  border-bottom: 1px solid rgba(29, 41, 57, 0.1); /* navy with opacity */
+}

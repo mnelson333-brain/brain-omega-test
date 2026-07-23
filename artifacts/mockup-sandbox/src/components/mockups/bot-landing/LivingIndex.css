@@ -1,0 +1,57 @@
+.li-root {
+  --bot-bg: #F0F4F8;
+  --bot-card: #FFFFFF;
+  --bot-navy: #1D2939;
+  --bot-red: #E61E26;
+  --bot-amber: #FDBA16;
+  --bot-cyan: #00AEEF;
+  --bot-text: #475467;
+  --bot-border: #E2E8F0;
+  
+  background-color: var(--bot-bg);
+  color: var(--bot-navy);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+.li-root .font-display {
+  font-family: "TT Wellingtons", system-ui, sans-serif;
+}
+
+/* Animations */
+@keyframes li-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.li-animate-fade-up {
+  animation: li-fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+.li-delay-1 { animation-delay: 0.1s; }
+.li-delay-2 { animation-delay: 0.2s; }
+.li-delay-3 { animation-delay: 0.3s; }
+.li-delay-4 { animation-delay: 0.4s; }
+
+.li-glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--bot-border);
+  box-shadow: 0 10px 40px -10px rgba(29, 41, 57, 0.08);
+  transition: all 0.8s ease;
+}
+
+.li-spectrum-bar {
+  background: linear-gradient(90deg, var(--bot-red) 0%, var(--bot-amber) 50%, var(--bot-cyan) 100%);
+}
+
+.li-hero-transition {
+  transition: background-color 1s ease, color 1s ease, stroke 1s ease;
+}

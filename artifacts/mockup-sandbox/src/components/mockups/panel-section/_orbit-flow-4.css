@@ -1,0 +1,50 @@
+@keyframes orbit4-slide-in {
+  from { width: 0; }
+}
+
+@keyframes orbit4-pop-in {
+  0% { transform: translateY(-50%) scale(0); opacity: 0; }
+  70% { transform: translateY(-50%) scale(1.2); opacity: 1; }
+  100% { transform: translateY(-50%) scale(1); opacity: 1; }
+}
+
+@keyframes orbit4-trace-flow {
+  from { stroke-dashoffset: 1000; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes orbit4-pulse {
+  0% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.05); opacity: 0.4; }
+  100% { transform: scale(1); opacity: 0.8; }
+}
+
+.orbit4-bg-cyan {
+  background: linear-gradient(to right, #E61E26 0%, #FDBA16 40%, #00AEEF 100%);
+}
+
+.orbit4-bg-gold {
+  background: linear-gradient(to right, #E61E26 0%, #FDBA16 100%);
+}
+
+.orbit4-hero-ring {
+  background: conic-gradient(from 180deg at 50% 50%, #E61E26 0deg, #FDBA16 120deg, #00AEEF 240deg, #E61E26 360deg);
+}
+
+.orbit4-pulse-ring {
+  animation: orbit4-pulse 4s infinite ease-in-out;
+}
+
+.animate-orbit4-slide {
+  animation: orbit4-slide-in 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-orbit4-pop {
+  animation: orbit4-pop-in 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}
+
+.orbit4-trace {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: orbit4-trace-flow 2s cubic-bezier(0.25, 1, 0.5, 1) forwards;
+}

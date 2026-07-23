@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.fbt-container {
+  --bg-color: #F0F4F8;
+  --navy: #1D2939;
+  background-color: var(--bg-color);
+  color: var(--navy);
+}
+
+.font-archivo {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.font-figtree {
+  font-family: 'Figtree', sans-serif;
+}
+
+/* Chips Animations */
+.fbt-chip {
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: fbtSlideFadeIn 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes fbtSlideFadeIn {
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Flow Lines */
+.fbt-traveling-dash {
+  animation: fbtDashAnim 4s linear infinite;
+  /* Start offset pushes the dash completely off the right side before it travels left */
+}
+
+@keyframes fbtDashAnim {
+  0% { stroke-dashoffset: 120; }
+  100% { stroke-dashoffset: -20; }
+}
+
+/* Spectrum Marker */
+.fbt-marker-container {
+  left: 0%;
+  animation: fbtSlideMarker 1.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation-delay: 1.2s;
+}
+
+@keyframes fbtSlideMarker {
+  0% { left: 0%; }
+  100% { left: 84%; }
+}
+
+.fbt-pulse-marker {
+  animation: fbtPulseGlow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes fbtPulseGlow {
+  0% { box-shadow: 0 0 0 0 rgba(0, 174, 239, 0.5); }
+  70% { box-shadow: 0 0 0 12px rgba(0, 174, 239, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(0, 174, 239, 0); }
+}
+
+.fbt-fade-in {
+  opacity: 0;
+  animation: fbtSimpleFade 0.8s ease forwards;
+  animation-delay: 1s;
+}
+
+@keyframes fbtSimpleFade {
+  to { opacity: 1; }
+}

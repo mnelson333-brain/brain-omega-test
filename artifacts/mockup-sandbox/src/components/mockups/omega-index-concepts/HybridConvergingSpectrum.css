@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.font-archivo {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.font-figtree {
+  font-family: 'Figtree', sans-serif;
+}
+
+.hcs-bg {
+  background-color: #F0F4F8;
+  color: #1D2939;
+}
+
+.hcs-chip {
+  background-color: white;
+  border: 1px solid rgba(29, 41, 57, 0.15);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.hcs-chip:hover {
+  transform: translateY(-2px);
+  border-color: #00AEEF;
+}
+
+.hcs-flow-line {
+  stroke: rgba(29, 41, 57, 0.2);
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 6 6;
+  animation: hcsFlowAnim 15s linear infinite;
+}
+
+.hcs-flow-line-active {
+  stroke: #00AEEF;
+  stroke-width: 2.5;
+  fill: none;
+  stroke-dasharray: 8 8;
+  animation: hcsFlowAnim 10s linear infinite;
+}
+
+@keyframes hcsFlowAnim {
+  to {
+    stroke-dashoffset: -200;
+  }
+}
+
+.hcs-pulse-marker {
+  animation: hcsPulseAnim 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes hcsPulseAnim {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 174, 239, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(0, 174, 239, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 174, 239, 0);
+  }
+}
+
+/* Staggered slide in */
+.hcs-slide-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: hcsSlideIn 0.6s ease forwards;
+}
+
+@keyframes hcsSlideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hcs-stagger-1 { animation-delay: 0.1s; }
+.hcs-stagger-2 { animation-delay: 0.2s; }
+.hcs-stagger-3 { animation-delay: 0.3s; }
+.hcs-stagger-4 { animation-delay: 0.4s; }
+.hcs-stagger-5 { animation-delay: 0.5s; }
+.hcs-stagger-6 { animation-delay: 0.6s; }
+.hcs-stagger-7 { animation-delay: 0.8s; }
+.hcs-stagger-8 { animation-delay: 1.0s; }
+
+/* Spectrum bar animation */
+.hcs-spectrum-grow {
+  transform-origin: left;
+  animation: hcsGrowX 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes hcsGrowX {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.hcs-marker-slide {
+  left: 0;
+  animation: hcsSlideMarker 1.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation-delay: 1.0s;
+}
+
+@keyframes hcsSlideMarker {
+  0% {
+    left: 0;
+  }
+  100% {
+    left: 84%;
+  }
+}

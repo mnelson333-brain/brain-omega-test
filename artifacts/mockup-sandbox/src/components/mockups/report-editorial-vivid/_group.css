@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Oswald:wght@200..700&display=swap');
+
+.report-vivid {
+  --brand-red: #E61E26;
+  --brand-navy: #1D2939;
+  --brand-slate: #475467;
+  --brand-white: #FFFFFF;
+  --brand-black: #222222;
+  --brand-cyan: #00AEEF;
+  --brand-gold: #FDBA16;
+
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--brand-white);
+  color: var(--brand-black);
+  -webkit-font-smoothing: antialiased;
+}
+
+.report-vivid .font-display {
+  font-family: 'Oswald', sans-serif;
+  text-transform: uppercase;
+}
+
+.report-vivid .text-balance {
+  text-wrap: balance;
+}
+
+.report-vivid .drop-cap::first-letter {
+  font-family: 'Oswald', sans-serif;
+  font-size: 5rem;
+  font-weight: 700;
+  float: left;
+  line-height: 0.8;
+  padding-right: 0.75rem;
+  padding-top: 0.5rem;
+  color: var(--brand-red);
+}
+
+/* Custom scrollbar for inner elements if needed */
+.report-vivid ::selection {
+  background-color: var(--brand-cyan);
+  color: var(--brand-black);
+}
+
+.marker-scale-bar {
+  display: flex;
+  height: 12px;
+  width: 100%;
+  background: #f1f1f1;
+}
+
+.marker-scale-segment {
+  flex: 1;
+  border-right: 2px solid var(--brand-white);
+  transition: all 0.3s ease;
+}
+.marker-scale-segment:last-child {
+  border-right: none;
+}

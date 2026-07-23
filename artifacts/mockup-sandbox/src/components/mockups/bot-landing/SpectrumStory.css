@@ -1,0 +1,89 @@
+.ss-root {
+  --ss-bg: #F0F4F8;
+  --ss-surface: #FFFFFF;
+  --ss-navy: #1D2939;
+  --ss-navy-light: #344054;
+  --ss-red: #E61E26;
+  --ss-amber: #FDBA16;
+  --ss-cyan: #00AEEF;
+  --ss-muted: #667085;
+  --ss-border: #E4E7EC;
+
+  background-color: var(--ss-bg);
+  color: var(--ss-navy);
+  font-family: system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.ss-nav {
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--ss-border);
+}
+
+.ss-section-red {
+  position: relative;
+}
+.ss-section-red::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 8px;
+  background-color: var(--ss-red);
+}
+
+.ss-section-amber {
+  position: relative;
+}
+.ss-section-amber::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 8px;
+  background: linear-gradient(to bottom, var(--ss-red), var(--ss-amber) 20%);
+}
+
+.ss-section-cyan {
+  position: relative;
+}
+.ss-section-cyan::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  width: 8px;
+  background: linear-gradient(to bottom, var(--ss-amber), var(--ss-cyan) 20%);
+}
+
+.ss-fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.ss-fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ss-delay-1 { transition-delay: 0.1s; }
+.ss-delay-2 { transition-delay: 0.2s; }
+.ss-delay-3 { transition-delay: 0.3s; }
+
+.ss-gradient-text {
+  background: linear-gradient(to right, var(--ss-red), var(--ss-amber), var(--ss-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.ss-score-bar {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--ss-border);
+  overflow: hidden;
+  position: relative;
+}
+.ss-score-fill {
+  position: absolute;
+  top: 0; left: 0; bottom: 0;
+  border-radius: 4px;
+}

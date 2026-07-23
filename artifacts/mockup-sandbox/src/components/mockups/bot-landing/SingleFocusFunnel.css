@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  --sff-bg: 220 15% 96%;
+  --sff-text: 225 15% 15%;
+  --sff-muted: 220 10% 45%;
+  --sff-accent: 345 80% 50%;
+  --sff-surface: 0 0% 100%;
+  --sff-border: 220 15% 85%;
+}
+
+.sff-root {
+  font-family: 'Inter', sans-serif;
+  background-color: hsl(var(--sff-bg));
+  color: hsl(var(--sff-text));
+  scroll-behavior: smooth;
+}
+
+.sff-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+.sff-section {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  padding: 4rem 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .sff-section {
+    padding: 6rem 4rem;
+  }
+}
+
+.sff-fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.sff-fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.sff-delay-1 { transition-delay: 150ms; }
+.sff-delay-2 { transition-delay: 300ms; }
+.sff-delay-3 { transition-delay: 450ms; }
+.sff-delay-4 { transition-delay: 600ms; }
+
+.sff-gradient-text {
+  background: linear-gradient(135deg, hsl(var(--sff-text)), hsl(var(--sff-muted)));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

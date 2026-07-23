@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500&display=swap');
+
+.pm-root {
+  --pm-bg: #F4F3EF;
+  --pm-surface: #EBEAE4;
+  --pm-text: #191918;
+  --pm-muted: #72716B;
+  --pm-accent: #4A5D4E; /* Sage green */
+  --pm-accent-light: #DCE1DC;
+  --pm-border: #D6D5CF;
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--pm-bg);
+  color: var(--pm-text);
+  overflow-x: hidden;
+}
+
+.pm-serif {
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.pm-fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1.2s cubic-bezier(0.2, 0.8, 0.2, 1), transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.pm-fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.pm-delay-1 { transition-delay: 0.1s; }
+.pm-delay-2 { transition-delay: 0.2s; }
+.pm-delay-3 { transition-delay: 0.3s; }

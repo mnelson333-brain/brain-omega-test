@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Oswald:wght@200..700&display=swap');
+
+.report-editorial-dark {
+  --dark-bg: #111827; /* Darker than 1D2939 to give 1D2939 room to be a surface */
+  --dark-surface: #1D2939;
+  --dark-text: #FFFFFF;
+  --dark-accent-red: #E61E26;
+  --dark-accent-cyan: #00AEEF;
+  --dark-muted: #475467;
+  --dark-gold: #FDBA16;
+  
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--dark-bg);
+  color: var(--dark-text);
+}
+
+.report-editorial-dark .font-display {
+  font-family: 'Oswald', sans-serif;
+}
+
+.report-editorial-dark .glowing-text-cyan {
+  text-shadow: 0 0 12px rgba(0, 174, 239, 0.6);
+}
+
+.report-editorial-dark .glowing-text-red {
+  text-shadow: 0 0 12px rgba(230, 30, 38, 0.6);
+}
+
+.report-editorial-dark .instrument-bar {
+  box-shadow: inset 0 0 4px rgba(0,0,0,0.5);
+}
+
+.report-editorial-dark .instrument-glow-cyan {
+  box-shadow: 0 0 15px rgba(0, 174, 239, 0.4);
+}
+
+.report-editorial-dark .instrument-glow-red {
+  box-shadow: 0 0 15px rgba(230, 30, 38, 0.4);
+}
+
+.report-editorial-dark .instrument-glow-gold {
+  box-shadow: 0 0 15px rgba(253, 186, 22, 0.4);
+}
+
+.report-editorial-dark .drop-cap::first-letter {
+  font-family: 'Oswald', sans-serif;
+  font-size: 4.5rem;
+  float: left;
+  line-height: 0.8;
+  padding-right: 0.75rem;
+  padding-top: 0.5rem;
+  color: var(--dark-accent-cyan);
+}

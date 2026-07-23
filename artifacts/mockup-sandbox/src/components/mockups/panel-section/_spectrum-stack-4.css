@@ -1,0 +1,30 @@
+.gauge-ring {
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+  transition: stroke-dashoffset 1s ease-in-out;
+}
+
+@keyframes gauge-fill {
+  0% {
+    stroke-dashoffset: var(--dasharray);
+  }
+  100% {
+    stroke-dashoffset: var(--dashoffset);
+  }
+}
+
+.animate-gauge {
+  animation: gauge-fill 1.5s ease-out forwards;
+}
+
+.glow-cyan {
+  filter: drop-shadow(0 0 8px rgba(0, 174, 239, 0.4));
+}
+
+.glow-gold {
+  filter: drop-shadow(0 0 8px rgba(253, 186, 22, 0.4));
+}
+
+.glow-red {
+  filter: drop-shadow(0 0 12px rgba(230, 30, 38, 0.5));
+}

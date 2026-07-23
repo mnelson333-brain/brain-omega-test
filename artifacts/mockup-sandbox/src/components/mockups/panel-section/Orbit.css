@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700;800;900&display=swap');
+
+.orbit-container {
+  font-family: 'Figtree', sans-serif;
+  --brand-red: #E61E26;
+  --brand-navy: #1D2939;
+  --brand-cyan: #00AEEF;
+  --brand-gold: #FDBA16;
+}
+
+.orbit-gradient-ring {
+  background: conic-gradient(from 180deg, var(--brand-red), var(--brand-cyan));
+  mask-image: radial-gradient(transparent 65%, black 66%);
+  -webkit-mask-image: radial-gradient(transparent 65%, black 66%);
+}
+
+.orbit-pulse {
+  animation: pulse-ring 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.5; }
+  50% { transform: scale(1.05); opacity: 0.1; }
+  100% { transform: scale(0.95); opacity: 0.5; }
+}
+
+.node-hover {
+  transition: all 0.3s ease;
+}
+.node-hover:hover {
+  transform: scale(1.1);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}

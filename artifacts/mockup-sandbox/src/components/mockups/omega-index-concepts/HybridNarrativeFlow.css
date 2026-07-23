@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.hyb-flow-bg {
+  background-color: #F0F4F8;
+  color: #1D2939;
+}
+
+.font-archivo {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.font-figtree {
+  font-family: 'Figtree', sans-serif;
+}
+
+/* Animations */
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: hybFadeInUp 0.8s ease forwards;
+}
+
+@keyframes hybFadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.stagger-1 { animation-delay: 0.2s; }
+.stagger-2 { animation-delay: 0.4s; }
+.stagger-3 { animation-delay: 0.6s; }
+.stagger-4 { animation-delay: 0.8s; }
+.stagger-5 { animation-delay: 1.0s; }
+.stagger-6 { animation-delay: 1.2s; }
+.stagger-7 { animation-delay: 1.4s; }
+.stagger-8 { animation-delay: 1.6s; }
+
+/* Flow Lines */
+.hyb-flow-line {
+  stroke: rgba(29, 41, 57, 0.2);
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 6 6;
+  animation: hybFlowAnim 2s linear infinite;
+}
+
+.hyb-flow-line-active {
+  stroke: #00AEEF;
+  stroke-width: 2.5;
+  stroke-dasharray: 8 8;
+}
+
+@keyframes hybFlowAnim {
+  to {
+    stroke-dashoffset: -20;
+  }
+}
+
+/* Chip Styles */
+.hyb-chip {
+  background-color: white;
+  border: 1px solid rgba(29, 41, 57, 0.15);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.hyb-chip:hover {
+  border-color: #00AEEF;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 174, 239, 0.1);
+}
+
+/* Marker Animation */
+.hyb-marker-slide {
+  transform: translateX(-50%) scale(0);
+  animation: markerPopSlide 1.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  animation-delay: 1.8s;
+}
+
+@keyframes markerPopSlide {
+  0% {
+    transform: translateX(-50%) scale(0);
+    left: 0%;
+  }
+  40% {
+    transform: translateX(-50%) scale(1.1);
+    left: 0%;
+  }
+  100% {
+    transform: translateX(-50%) scale(1);
+    left: 84%;
+  }
+}
+
+.hyb-pulse-ring {
+  animation: hybPulseAnim 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  animation-delay: 3.3s;
+}
+
+@keyframes hybPulseAnim {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 174, 239, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(0, 174, 239, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 174, 239, 0);
+  }
+}

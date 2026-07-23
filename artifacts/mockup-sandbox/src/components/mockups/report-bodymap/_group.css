@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-dark: #0a0e17;
+  --panel-bg: #131a26;
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+  
+  --brain-color: #00d2ff;
+  --heart-color: #ff3366;
+  --inflammation-color: #ffb700;
+  
+  --optimal: #10b981;
+  --suboptimal: #f59e0b;
+  --high-risk: #ef4444;
+}
+
+.bodymap-container {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+}
+
+.heading-font {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.glass-panel {
+  background: rgba(19, 26, 38, 0.6);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+.line-brain {
+  stroke: var(--brain-color);
+  filter: drop-shadow(0 0 4px rgba(0, 210, 255, 0.5));
+}
+
+.line-heart {
+  stroke: var(--heart-color);
+  filter: drop-shadow(0 0 4px rgba(255, 51, 102, 0.5));
+}
+
+.line-inflammation {
+  stroke: var(--inflammation-color);
+  filter: drop-shadow(0 0 4px rgba(255, 183, 0, 0.5));
+}
+
+.glow-brain {
+  text-shadow: 0 0 10px rgba(0, 210, 255, 0.3);
+}
+
+.glow-heart {
+  text-shadow: 0 0 10px rgba(255, 51, 102, 0.3);
+}
+
+.glow-inflammation {
+  text-shadow: 0 0 10px rgba(255, 183, 0, 0.3);
+}

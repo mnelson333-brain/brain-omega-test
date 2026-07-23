@@ -1,0 +1,82 @@
+/* V1 — Hairline card */
+.hv5b-frame-1 {
+  background: #ffffff;
+  border: 1px solid var(--bot-border);
+  border-radius: 16px;
+  padding: 28px 32px;
+  box-shadow: 0 2px 10px rgba(29, 41, 57, 0.04);
+}
+
+/* V2 — Certificate double border */
+.hv5b-frame-2 {
+  background: #ffffff;
+  border: 1px solid var(--bot-navy);
+  border-radius: 4px;
+  padding: 8px;
+}
+.hv5b-frame-2-inner {
+  border: 1px solid var(--bot-border);
+  border-radius: 2px;
+  padding: 24px 28px;
+}
+
+/* V3 — Technical corner-tick frame */
+.hv5b-frame-3 {
+  position: relative;
+  padding: 30px 34px;
+  border: 1px dashed rgba(29, 41, 57, 0.25);
+  background: rgba(255, 255, 255, 0.6);
+}
+.hv5b-frame-3::before,
+.hv5b-frame-3::after,
+.hv5b-frame-3 .hv5b-corner::before,
+.hv5b-frame-3 .hv5b-corner::after {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-color: var(--bot-cyan);
+  border-style: solid;
+}
+.hv5b-frame-3::before {
+  top: -2px;
+  left: -2px;
+  border-width: 3px 0 0 3px;
+}
+.hv5b-frame-3::after {
+  top: -2px;
+  right: -2px;
+  border-width: 3px 3px 0 0;
+}
+.hv5b-frame-3 .hv5b-corner::before {
+  bottom: -2px;
+  left: -2px;
+  border-width: 0 0 3px 3px;
+}
+.hv5b-frame-3 .hv5b-corner::after {
+  bottom: -2px;
+  right: -2px;
+  border-width: 0 3px 3px 0;
+}
+
+/* V4 — Badge plate with cyan top rule */
+.hv5b-frame-4 {
+  background: #ffffff;
+  border: 1px solid var(--bot-border);
+  border-top: 4px solid var(--bot-cyan);
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 12px 30px rgba(29, 41, 57, 0.08);
+}
+
+/* V5 — Spectrum gradient frame */
+.hv5b-frame-5 {
+  border-radius: 18px;
+  padding: 3px;
+  background: linear-gradient(90deg, var(--bot-red), var(--bot-amber), var(--bot-cyan));
+}
+.hv5b-frame-5-inner {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 26px 30px;
+}

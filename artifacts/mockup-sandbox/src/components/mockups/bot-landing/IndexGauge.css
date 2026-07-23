@@ -1,0 +1,83 @@
+.ig-root {
+  --bot-bg: #F0F4F8;
+  --bot-card: #FFFFFF;
+  --bot-navy: #1D2939;
+  --bot-red: #E61E26;
+  --bot-amber: #FDBA16;
+  --bot-cyan: #00AEEF;
+  --bot-text: #475467;
+  --bot-border: #E2E8F0;
+  
+  background-color: var(--bot-bg);
+  color: var(--bot-navy);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  overflow-x: hidden;
+}
+
+.ig-root .font-display {
+  font-family: "TT Wellingtons", system-ui, sans-serif;
+}
+
+/* Animations */
+@keyframes ig-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ig-animate-fade-up {
+  animation: ig-fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+.ig-delay-1 { animation-delay: 0.1s; }
+.ig-delay-2 { animation-delay: 0.2s; }
+.ig-delay-3 { animation-delay: 0.3s; }
+.ig-delay-4 { animation-delay: 0.4s; }
+.ig-delay-5 { animation-delay: 0.5s; }
+
+.ig-spectrum-text {
+  background: linear-gradient(90deg, var(--bot-red) 0%, var(--bot-amber) 40%, var(--bot-cyan) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.ig-glass {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--bot-border);
+  box-shadow: 0 20px 40px -10px rgba(29, 41, 57, 0.08);
+}
+
+.ig-gauge-track {
+  stroke: var(--bot-border);
+}
+
+.ig-gauge-progress {
+  stroke-linecap: round;
+  transition: stroke-dashoffset 2s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ig-marker-fade {
+  animation: ig-fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: 1.5s;
+  opacity: 0;
+}
+
+.ig-glow-bg {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(0, 174, 239, 0.08) 0%, rgba(0, 174, 239, 0) 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  pointer-events: none;
+}

@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+.bs-root {
+  --bs-bg: #F0F4F8;
+  --bs-surface: #FFFFFF;
+  --bs-text: #1D2939;
+  --bs-red: #E61E26;
+  --bs-amber: #FDBA16;
+  --bs-cyan: #00AEEF;
+  --bs-muted: #64748B;
+  --bs-border: #E2E8F0;
+
+  background-color: var(--bs-bg);
+  color: var(--bs-text);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.bs-display {
+  font-family: 'Outfit', sans-serif;
+}
+
+.bs-fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bs-fade-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.bs-delay-1 { transition-delay: 100ms; }
+.bs-delay-2 { transition-delay: 200ms; }
+.bs-delay-3 { transition-delay: 300ms; }
+
+.bs-gradient-text {
+  background: linear-gradient(90deg, var(--bs-red), var(--bs-amber), var(--bs-cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.bs-spectrum-bar {
+  background: linear-gradient(90deg, var(--bs-red), var(--bs-amber), var(--bs-cyan));
+}

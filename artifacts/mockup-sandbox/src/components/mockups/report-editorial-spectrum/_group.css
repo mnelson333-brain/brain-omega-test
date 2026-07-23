@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.report-editorial-spectrum {
+  --bot-red: #E61E26;
+  --bot-navy: #1D2939;
+  --bot-slate: #475467;
+  --bot-white: #FFFFFF;
+  --bot-black: #222222;
+  --bot-cyan: #00AEEF;
+  --bot-gold: #FDBA16;
+
+  --spectrum-bg: #FFFFFF;
+  --spectrum-surface: #F8FAFC;
+  --spectrum-text: #222222;
+  --spectrum-muted: #475467;
+  --spectrum-border: #E2E8F0;
+  
+  font-family: 'Figtree', sans-serif;
+  background-color: var(--spectrum-bg);
+  color: var(--spectrum-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.report-editorial-spectrum .font-display {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.report-editorial-spectrum .spectrum-rule {
+  border-bottom: 2px solid var(--bot-black);
+}
+
+.report-editorial-spectrum .spectrum-rule-thin {
+  border-bottom: 1px solid var(--spectrum-border);
+}
+
+.report-editorial-spectrum .drop-cap::first-letter {
+  font-family: 'Archivo Narrow', sans-serif;
+  font-size: 5rem;
+  font-weight: 700;
+  float: left;
+  line-height: 0.85;
+  padding-right: 0.75rem;
+  padding-top: 0.25rem;
+  color: var(--bot-red);
+}

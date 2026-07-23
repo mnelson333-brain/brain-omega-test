@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.hyb-ep-bg {
+  background-color: #F0F4F8;
+  color: #1D2939;
+}
+
+.font-archivo {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.font-figtree {
+  font-family: 'Figtree', sans-serif;
+}
+
+.hyb-ep-flow-line {
+  stroke: rgba(29, 41, 57, 0.15);
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 6 6;
+  animation: hybEpFlowAnim 15s linear infinite;
+}
+
+.hyb-ep-flow-line-active {
+  stroke: #00AEEF;
+  stroke-width: 2;
+  stroke-dasharray: 6 6;
+  animation: hybEpFlowAnim 15s linear infinite reverse;
+}
+
+@keyframes hybEpFlowAnim {
+  to {
+    stroke-dashoffset: -200;
+  }
+}
+
+.hyb-ep-fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: hybEpFadeInUp 0.6s ease forwards;
+}
+
+@keyframes hybEpFadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hyb-ep-stagger-1 { animation-delay: 0.1s; }
+.hyb-ep-stagger-2 { animation-delay: 0.2s; }
+.hyb-ep-stagger-3 { animation-delay: 0.3s; }
+.hyb-ep-stagger-4 { animation-delay: 0.4s; }
+.hyb-ep-stagger-5 { animation-delay: 0.5s; }
+.hyb-ep-stagger-6 { animation-delay: 0.6s; }
+
+.hyb-ep-fill-bar {
+  transform-origin: bottom;
+  animation: hybEpGrowUp 1.5s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation-delay: 0.8s;
+}
+
+@keyframes hybEpGrowUp {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.hyb-ep-marker {
+  opacity: 0;
+  transform: translateX(-50%) translateY(20px);
+  animation: hybEpMarkerSlide 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+  animation-delay: 2s;
+}
+
+@keyframes hybEpMarkerSlide {
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}
+
+.hyb-ep-pulse {
+  animation: hybEpPulseAnim 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  animation-delay: 3s;
+}
+
+@keyframes hybEpPulseAnim {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 174, 239, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(0, 174, 239, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 174, 239, 0);
+  }
+}

@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400..700;1,400..700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+.font-archivo {
+  font-family: 'Archivo Narrow', sans-serif;
+}
+
+.font-figtree {
+  font-family: 'Figtree', sans-serif;
+}
+
+.flow-bg {
+  background-color: #F0F4F8;
+  color: #1D2939;
+}
+
+.flow-card {
+  background-color: white;
+  border: 1px solid rgba(29, 41, 57, 0.1);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+}
+
+.flow-chip {
+  background-color: white;
+  border: 1px solid rgba(29, 41, 57, 0.15);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s ease;
+}
+
+.flow-chip:hover {
+  transform: translateX(4px);
+  border-color: #00AEEF;
+}
+
+.flow-line {
+  stroke: rgba(29, 41, 57, 0.2);
+  stroke-width: 2;
+  fill: none;
+  stroke-dasharray: 6 6;
+  animation: flowAnim 20s linear infinite;
+}
+
+.flow-line-active {
+  stroke: #00AEEF;
+  stroke-width: 2.5;
+  stroke-dasharray: 8 8;
+}
+
+@keyframes flowAnim {
+  to {
+    stroke-dashoffset: -200;
+  }
+}
+
+.pulse-ring {
+  animation: pulseAnim 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulseAnim {
+  0% {
+    box-shadow: 0 0 0 0 rgba(0, 174, 239, 0.4);
+  }
+  70% {
+    box-shadow: 0 0 0 15px rgba(0, 174, 239, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(0, 174, 239, 0);
+  }
+}

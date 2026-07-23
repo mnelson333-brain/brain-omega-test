@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700;800;900&display=swap');
+
+.es-panel {
+  font-family: 'Figtree', sans-serif;
+  background-color: #F8FAFC;
+  color: #1D2939;
+}
+
+.es-brand-red { color: #E61E26; }
+.es-brand-navy { color: #1D2939; }
+.es-brand-cyan { color: #00AEEF; }
+.es-brand-gold { color: #FDBA16; }
+
+.es-bg-red { background-color: #E61E26; }
+.es-bg-navy { background-color: #1D2939; }
+.es-bg-cyan { background-color: #00AEEF; }
+.es-bg-gold { background-color: #FDBA16; }
+
+.es-text-body { color: #475569; }
+
+.es-border-brand { border-color: #E2E8F0; }
